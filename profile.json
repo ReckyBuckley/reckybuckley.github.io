@@ -1,0 +1,493 @@
+{
+  "profile": [
+    [
+      "周意林",
+      "Yilin Zhou",
+      "讲师",
+      "Lecturer",
+      "安徽师范大学",
+      "Anhui Normal University",
+      "计算机与信息学院（人工智能学院）",
+      "School of Computer and Information (School of Artificial Intelligence)",
+      "2026年6月获东北财经大学统计学专业经济学博士学位。研究方向包括机器学习、智能优化和统计预测，特别是利用多源时空数据预测电力负荷、风电与光伏出力、能源价格和旅游需求，并分析影响预测结果的关键因素。目前也在关注预测上游的数据质量恢复和下游的控制优化问题。",
+      "In June 2026, I received a PhD in Economics from Dongbei University of Finance and Economics, specializing in statistics. My research covers machine learning, intelligent optimization and statistical forecasting. I use spatiotemporal data from multiple sources to forecast electricity demand, wind and solar power output, energy prices and tourism demand, and to identify the key factors behind these forecasts. I also study how to restore data quality before forecasting and how to use forecasts to optimize control decisions.",
+      "alexsunder_simons@126.com",
+      "0000-0002-6522-6655",
+      "https://www.ahnu.edu.cn/",
+      "https://ci.ahnu.edu.cn/"
+    ]
+  ],
+  "news": [
+    [
+      "2026.11",
+      "多区域电力负荷预测与区间校准研究发表于 Electronics。",
+      "Our work on multi-zone load forecasting and calibrated prediction intervals appeared in Electronics.",
+      "p0"
+    ],
+    [
+      "2026.09",
+      "二氧化硫排放权交易与股权风险定价研究发表于 International Review of Economics and Finance。",
+      "Our study of SO₂ emissions trading and equity risk pricing appeared in International Review of Economics and Finance.",
+      "p1"
+    ],
+    [
+      "2026.09",
+      "天然气价格预测与模型解释研究在 Information Sciences 在线发表。",
+      "Information Sciences published our work on interpretable natural gas price forecasting online.",
+      "p2"
+    ],
+    [
+      "2025.12",
+      "碳价预测研究发表于 Energy Economics。",
+      "My work on carbon price forecasting appeared in Energy Economics.",
+      "p3"
+    ],
+    [
+      "2025",
+      "获得博士研究生学业二等奖学金。",
+      "Received a second-class doctoral academic scholarship.",
+      "#awards"
+    ],
+    [
+      "2025",
+      "旅游需求区间预测研究发表于 Journal of Hospitality & Tourism Research。",
+      "My study of tourism demand intervals appeared in Journal of Hospitality & Tourism Research.",
+      "p4"
+    ],
+    [
+      "2025",
+      "多场站可再生能源概率预测研究发表于 IEEE Transactions on Sustainable Energy。",
+      "Our research on renewable energy forecasting appeared in IEEE Transactions on Sustainable Energy.",
+      "p5"
+    ],
+    [
+      "2024",
+      "主持辽宁省教育厅研究生科研创新专项项目，研究旅游需求预测。",
+      "Led a Liaoning graduate research project on tourism demand forecasting.",
+      "#projects"
+    ],
+    [
+      "2023.09",
+      "进入东北财经大学攻读统计学博士学位。",
+      "Began my doctoral studies in Statistics at Dongbei University of Finance and Economics.",
+      "#education"
+    ],
+    [
+      "2022",
+      "获得硕士研究生国家奖学金。",
+      "Received the National Scholarship for Master’s Students.",
+      "#awards"
+    ]
+  ],
+  "papers": [
+    [
+      "2026",
+      "An Interpretable Multiscale Dynamic Graph Framework for Multi-Zone Electricity Load Forecasting with Calibrated Prediction Intervals",
+      "Electronics",
+      "10.3390/electronics15235503",
+      "1",
+      "Yilin Zhou, Puyang Ma",
+      "15(23), 5503",
+      "2026-11-25",
+      "2026",
+      "1",
+      "t0",
+      "p0"
+    ],
+    [
+      "2026",
+      "Market-based environmental regulation and equity risk pricing: Evidence from China's SO₂ emissions trading pilot",
+      "International Review of Economics and Finance",
+      "10.1016/j.iref.2026.105856",
+      "6",
+      "Xiaofei Li, Yunying Guo, Yilin Zhou",
+      "112, 105856",
+      "2026-09-14",
+      "2026",
+      "1",
+      "t2",
+      "p1"
+    ],
+    [
+      "2026",
+      "An integrated analytical framework for natural gas pricing: combining multi-source drivers, forecast enhancement, and model interpretability",
+      "Information Sciences",
+      "10.1016/j.ins.2026.124144",
+      "1",
+      "Yilin Zhou, Jianzhou Wang, Jialu Gao, Kang Wang, Helen Lu",
+      "761, 124144",
+      "2026-09-09",
+      "2027",
+      "1",
+      "t2",
+      "p2"
+    ],
+    [
+      "2025",
+      "An interpretable analytical framework for carbon price forecasting: Combining multi-source factors and price decomposition",
+      "Energy Economics",
+      "10.1016/j.eneco.2025.109020",
+      "1",
+      "Yilin Zhou, Jianzhou Wang, Kang Wang, Jialu Gao, Hongmin Li, Haiyan Lu",
+      "",
+      "",
+      "",
+      "1",
+      "t2",
+      "p3"
+    ],
+    [
+      "2025",
+      "Tourism demand interval forecasting with an intelligence optimization-based integration method",
+      "Journal of Hospitality & Tourism Research",
+      "10.1177/10963480241305748",
+      "1",
+      "Yilin Zhou, Hengyun Li, Jianzhou Wang, Yue Yu",
+      "",
+      "",
+      "",
+      "1",
+      "t0",
+      "p4"
+    ],
+    [
+      "2025",
+      "An integrated sparse gated graph density network based on transfer learning for multi-site probabilistic forecasting of renewable energy",
+      "IEEE Transactions on Sustainable Energy",
+      "10.1109/TSTE.2024.3478760",
+      "4",
+      "",
+      "",
+      "",
+      "",
+      "0",
+      "t2",
+      "p5"
+    ],
+    [
+      "2024",
+      "Enhancing investment performance of Black-Litterman model with AI hybrid system: Can it be done?",
+      "Expert Systems with Applications",
+      "10.1016/j.eswa.2023.122924",
+      "3",
+      "",
+      "",
+      "",
+      "",
+      "0",
+      "t2",
+      "p6"
+    ],
+    [
+      "2023",
+      "A novel interval forecasting system based on multi-objective optimization and hybrid data reconstruct strategy",
+      "Expert Systems with Applications",
+      "10.1016/j.eswa.2023.119539",
+      "0",
+      "Jianzhou Wang, Yilin Zhou, He Jiang",
+      "",
+      "",
+      "",
+      "0",
+      "t0",
+      "p7"
+    ],
+    [
+      "2023",
+      "A combined prediction system for PM2.5 concentration integrating spatio-temporal correlation extracting, multi-objective optimization weighting and non-parametric estimation",
+      "Atmospheric Pollution Research",
+      "10.1016/j.apr.2023.101880",
+      "5",
+      "",
+      "",
+      "",
+      "",
+      "0",
+      "t1",
+      "p8"
+    ],
+    [
+      "2022",
+      "Short-term photovoltaic power forecasting based on signal decomposition and machine learning optimization",
+      "Energy Conversion and Management",
+      "10.1016/j.enconman.2022.115944",
+      "1",
+      "Yilin Zhou, Jianzhou Wang, Zhiwu Li, Haiyan Lu",
+      "",
+      "",
+      "",
+      "0",
+      "t2",
+      "p9"
+    ],
+    [
+      "2022",
+      "Short-term wind power prediction optimized by multi-objective dragonfly algorithm based on variational mode decomposition",
+      "Chaos, Solitons & Fractals",
+      "10.1016/j.chaos.2022.111982",
+      "1",
+      "Yilin Zhou, Jianzhou Wang, Haiyan Lu, Weigang Zhao",
+      "",
+      "",
+      "",
+      "0",
+      "t1",
+      "p10"
+    ],
+    [
+      "2022",
+      "Hour-ahead photovoltaic generation forecasting method based on machine learning and multi objective optimization algorithm",
+      "Applied Energy",
+      "10.1016/j.apenergy.2022.118725",
+      "0",
+      "Jianzhou Wang, Yilin Zhou, Zhiwu Li",
+      "",
+      "",
+      "",
+      "1",
+      "t1",
+      "p11"
+    ],
+    [
+      "2022",
+      "A novel air pollutant concentration prediction system based on decomposition-ensemble mode and multi-objective optimization for environmental system management",
+      "Systems",
+      "10.3390/systems10050139",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "0",
+      "t1",
+      "p12"
+    ]
+  ],
+  "topics": [
+    [
+      "chart",
+      "统计预测与时间序列分析",
+      "Statistical forecasting and time series",
+      "从历史观测中识别趋势、周期与波动。围绕旅游需求和电力负荷，研究如何在给出预测值的同时，用预测区间表达未来的不确定性。",
+      "I study trends, cycles and fluctuations in observed data. For tourism demand and electricity loads, I investigate how prediction intervals can express uncertainty alongside point forecasts.",
+      "t0"
+    ],
+    [
+      "network",
+      "机器学习与智能优化",
+      "Machine learning and optimization",
+      "研究如何用多目标优化选择模型参数、组合不同模型的预测结果，在预测区间的覆盖率与宽度之间取得平衡。",
+      "I use multi-objective optimization to tune models and combine forecasts, studying the trade-off between the coverage and width of prediction intervals.",
+      "t1"
+    ],
+    [
+      "wind",
+      "能源预测与金融管理",
+      "Energy forecasting and finance",
+      "结合气象观测和市场数据，预测风电与光伏出力、天然气价格和碳价。我也关注环境政策如何影响企业融资，研究二氧化硫排放权交易试点对权益资本成本的影响。",
+      "I use weather and market data to forecast wind and solar generation, natural gas prices and carbon prices. I also study how China’s SO₂ emissions trading pilot affects firms’ cost of equity capital.",
+      "t2"
+    ]
+  ],
+  "projects": [
+    [
+      "DUFEYJS24029",
+      "复杂信息环境下旅游需求预测的可解释性集成框架构建及应用研究",
+      "An interpretable ensemble framework for forecasting tourism demand in complex information environments",
+      "2024 年度辽宁省教育厅研究生科研创新专项项目",
+      "2024 Graduate Research Innovation Program, Liaoning Provincial Department of Education",
+      "1"
+    ],
+    [
+      "72471049",
+      "基于卫星图像和多模态深度学习的光伏功率时空概率预测研究",
+      "Spatiotemporal probabilistic forecasting of photovoltaic power using satellite imagery and multimodal deep learning",
+      "国家自然科学基金面上项目",
+      "General Program, National Natural Science Foundation of China",
+      "0"
+    ],
+    [
+      "71671029",
+      "大规模风电并网管理中的风能资源评估与预测研究",
+      "Wind resource assessment and forecasting for large-scale integration into the power grid",
+      "国家自然科学基金面上项目",
+      "General Program, National Natural Science Foundation of China",
+      "0"
+    ],
+    [
+      "17ZDA093",
+      "大数据时代雾霾污染经济损失评估及防治对策研究",
+      "Assessing economic losses from haze pollution and developing prevention strategies in the era of big data",
+      "国家社科基金重大项目",
+      "Major Project, National Social Science Fund of China",
+      "0"
+    ]
+  ],
+  "education": [
+    [
+      "2023.09",
+      "2026.06",
+      "2026.06",
+      "东北财经大学",
+      "Dongbei University of Finance and Economics",
+      "经济学博士（统计学专业）",
+      "PhD in Economics (Statistics)",
+      "导师　田成诗教授",
+      "Advisor · Prof. Chengshi Tian"
+    ],
+    [
+      "2020.09",
+      "2023.01",
+      "2023.01",
+      "东北财经大学",
+      "Dongbei University of Finance and Economics",
+      "统计学 · 硕士",
+      "Master’s degree in Statistics",
+      "导师　王建州教授",
+      "Advisor · Prof. Jianzhou Wang"
+    ],
+    [
+      "2016.09",
+      "2020.07",
+      "2020.07",
+      "安庆师范大学",
+      "Anqing Normal University",
+      "应用统计学 · 学士",
+      "Bachelor’s degree in Applied Statistics",
+      "",
+      ""
+    ]
+  ],
+  "awards": [
+    [
+      "2025",
+      "博士研究生学业二等奖学金",
+      "Second-class Academic Scholarship for Doctoral Students",
+      "0"
+    ],
+    [
+      "2023",
+      "博士研究生新生入学一等奖学金",
+      "First-class Entrance Scholarship for Doctoral Students",
+      "0"
+    ],
+    [
+      "2023",
+      "指导学生获美国大学生数学建模竞赛 H 奖",
+      "Advised an Honorable Mention team in the Mathematical Contest in Modeling",
+      "1"
+    ],
+    [
+      "2022",
+      "硕士研究生国家奖学金",
+      "National Scholarship for Master’s Students",
+      "0"
+    ],
+    [
+      "2022",
+      "硕士研究生学业一等奖学金",
+      "First-class Academic Scholarship for Master’s Students",
+      "0"
+    ],
+    [
+      "2021",
+      "研究生数学建模竞赛二等奖",
+      "Second Prize, Graduate Mathematical Modeling Competition",
+      "0"
+    ],
+    [
+      "2021",
+      "指导学生获美国大学生数学建模竞赛 H 奖",
+      "Advised an Honorable Mention team in the Mathematical Contest in Modeling",
+      "1"
+    ],
+    [
+      "2020",
+      "硕士研究生新生入学二等奖学金",
+      "Second-class Entrance Scholarship for Master’s Students",
+      "0"
+    ]
+  ],
+  "journals": [
+    [
+      "Engineering Applications of Artificial Intelligence"
+    ],
+    [
+      "Alexandria Engineering Journal"
+    ],
+    [
+      "International Journal of Computational Intelligence Systems"
+    ]
+  ],
+  "cases": [
+    [
+      "chart",
+      "怎样判断用电负荷预测是否可靠？",
+      "How reliable is a load forecast?",
+      "用前七天的负荷和气象数据，分别预测未来 10 分钟、1 小时和 3 小时的用电负荷。将数据按时间顺序划分，比较各个预测步长下的平均绝对误差。",
+      "Use seven days of load and weather data to predict demand 10 minutes, one hour and three hours ahead. Split the observations chronologically and compare mean absolute errors across horizons.",
+      "如果模型给出的区间总能覆盖实测值，但区间非常宽，这个预测对调度人员还有多大帮助？",
+      "If an interval covers every observation but is very wide, how useful is it to a grid operator?",
+      "p0"
+    ],
+    [
+      "wind",
+      "怎样解释天然气价格预测？",
+      "What drives a natural gas price forecast?",
+      "选择气温、库存和历史价格作为输入，分别建立只使用历史价格的基准模型和加入其他变量的模型。在同一段测试期内，观察两者在哪些时段出现明显差异。",
+      "Compare a price-only baseline with a model that also uses temperature and inventories. Use the same test period to identify when their forecasts differ most.",
+      "模型对某个变量的依赖程度，能否说明这个变量是价格变化的原因？",
+      "Does a model’s reliance on a variable establish that it caused a change in prices?",
+      "p2"
+    ],
+    [
+      "network",
+      "如何评估排放权交易的影响？",
+      "How can we evaluate emissions trading?",
+      "以二氧化硫排放权交易试点为例，分别绘制试点省份和非试点省份企业的平均权益资本成本曲线，观察政策实施前后的变化。",
+      "Plot the average cost of equity for firms in pilot and non-pilot provinces before and after the SO₂ emissions trading pilot.",
+      "如果两组企业在政策实施前的变化趋势已经不同，应该怎样解释实施后的差距？",
+      "If the two groups were already on different trends before the pilot, how should we interpret the gap afterwards?",
+      "p1"
+    ]
+  ],
+  "writing": [
+    [
+      "摘要如何交代研究问题？",
+      "How can an abstract define the question?",
+      "先说明谁在什么条件下需要预测，再说明现有方法遗漏了什么。以电力负荷为例，点预测回答用电量大约是多少，预测区间则说明调度时需要考虑多大的波动。",
+      "Identify the decision maker and the gap in existing work. A point forecast estimates demand, while an interval conveys the range a grid operator needs to consider.",
+      "电网调度既需要估计各区域的用电负荷，也需要判断预测误差可能有多大。本文研究如何在多个区域同时预测负荷，并校准预测区间。",
+      "Grid operators need both regional demand estimates and a measure of forecast uncertainty. We study how to forecast loads across zones and calibrate prediction intervals.",
+      "p0"
+    ],
+    [
+      "实验设计怎样写得可复现？",
+      "What makes a forecasting experiment reproducible?",
+      "写清数据的采样间隔、输入窗口、预测步长和划分依据。尤其要交代跨越数据集边界的样本归属于哪一组。",
+      "Report the sampling interval, input window, forecast horizon and split rule. Explain how windows crossing split boundaries are assigned.",
+      "每 10 分钟采样一次，使用连续 1,008 个观测值作为输入，预测下一时点的负荷。样本按预测目标所在的时间段划分。",
+      "At ten-minute intervals, we use the preceding 1,008 observations to predict the next load value. We assign each sample to a split by its target time.",
+      "p0"
+    ],
+    [
+      "怎样区分预测解释和因果解释？",
+      "How do predictive and causal claims differ?",
+      "写作时区分模型依赖哪些特征与政策是否改变了某个结果。前者可以从模型解释中讨论，后者还需要说明研究设计及其识别假设。",
+      "Distinguish the features used by a model from the effects of a policy. A causal claim requires a research design and explicit identifying assumptions.",
+      "某变量对天然气价格预测的贡献较大，说明模型在这一时段较多地使用了该变量。仅凭这一结果，无法确定改变该变量会使价格变动多少。",
+      "A large contribution to gas price predictions shows that the model relied on that variable during the period. It does not establish how much prices would change under an intervention.",
+      "p2"
+    ]
+  ],
+  "recruiting": [
+    [
+      "招生专业、报考条件、名额及申请时间以安徽师范大学和学院当年发布的招生简章为准。",
+      "Please consult the current admissions notices from Anhui Normal University and the school for programs, eligibility, available places and deadlines.",
+      "如想交流时间序列预测、机器学习或能源金融方面的研究问题，可在邮件中简要介绍学习背景、感兴趣的问题，以及已经尝试过的分析方法。",
+      "For questions about time series forecasting, machine learning or energy finance, please briefly describe your academic background, research question and any methods you have tried.",
+      "从用电负荷预测入手，尝试把一个实际问题写成可检验的假设。选定预测时点，列出当时可获得的数据，再用同一组测试样本比较不同方法。",
+      "Start with electricity demand and turn a practical question into a testable hypothesis. Choose a forecast origin, list the data available then and compare models on the same test observations."
+    ]
+  ]
+}
