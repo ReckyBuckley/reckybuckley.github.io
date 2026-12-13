@@ -156,8 +156,8 @@
       "IEEE Transactions on Sustainable Energy",
       "10.1109/TSTE.2024.3478760",
       "4",
-      "",
-      "",
+      "Kang Wang, Jianzhou Wang, Zhiwu Li, Yilin Zhou",
+      "16, 673-685",
       "",
       "",
       "0",
@@ -170,8 +170,8 @@
       "Expert Systems with Applications",
       "10.1016/j.eswa.2023.122924",
       "3",
-      "",
-      "",
+      "Jialu Gao, Jianzhou Wang, Yilin Zhou, Mengzheng Lv, Danxiang Wei",
+      "244, 122924",
       "",
       "",
       "0",
@@ -198,8 +198,8 @@
       "Atmospheric Pollution Research",
       "10.1016/j.apr.2023.101880",
       "5",
-      "",
-      "",
+      "Jianzhou Wang, Yuansheng Qian, Yuyang Gao, Mengzheng Lv, Yilin Zhou",
+      "14, 101880",
       "",
       "",
       "0",
@@ -254,8 +254,8 @@
       "Systems",
       "10.3390/systems10050139",
       "2",
-      "",
-      "",
+      "Yan Hao, Yilin Zhou, Jialu Gao, Jianzhou Wang",
+      "10, 139",
       "",
       "",
       "0",
@@ -422,33 +422,13 @@
   "cases": [
     [
       "chart",
-      "怎样判断用电负荷预测是否可靠？",
-      "How reliable is a load forecast?",
-      "用前七天的负荷和气象数据，分别预测未来 10 分钟、1 小时和 3 小时的用电负荷。将数据按时间顺序划分，比较各个预测步长下的平均绝对误差。",
-      "Use seven days of load and weather data to predict demand 10 minutes, one hour and three hours ahead. Split the observations chronologically and compare mean absolute errors across horizons.",
-      "如果模型给出的区间总能覆盖实测值，但区间非常宽，这个预测对调度人员还有多大帮助？",
-      "If an interval covers every observation but is very wide, how useful is it to a grid operator?",
-      "p0"
-    ],
-    [
-      "wind",
-      "怎样解释天然气价格预测？",
-      "What drives a natural gas price forecast?",
-      "选择气温、库存和历史价格作为输入，分别建立只使用历史价格的基准模型和加入其他变量的模型。在同一段测试期内，观察两者在哪些时段出现明显差异。",
-      "Compare a price-only baseline with a model that also uses temperature and inventories. Use the same test period to identify when their forecasts differ most.",
-      "模型对某个变量的依赖程度，能否说明这个变量是价格变化的原因？",
-      "Does a model’s reliance on a variable establish that it caused a change in prices?",
-      "p2"
-    ],
-    [
-      "network",
-      "如何评估排放权交易的影响？",
-      "How can we evaluate emissions trading?",
-      "以二氧化硫排放权交易试点为例，分别绘制试点省份和非试点省份企业的平均权益资本成本曲线，观察政策实施前后的变化。",
-      "Plot the average cost of equity for firms in pilot and non-pilot provinces before and after the SO₂ emissions trading pilot.",
-      "如果两组企业在政策实施前的变化趋势已经不同，应该怎样解释实施后的差距？",
-      "If the two groups were already on different trends before the pilot, how should we interpret the gap afterwards?",
-      "p1"
+      "数学建模",
+      "Mathematical Modeling",
+      "从问题分析、模型假设到算法求解与结果检验，学习综合评价、回归分析、时间序列预测、数学规划和智能优化。结合能源、交通和经济管理中的实际问题，使用 Python 进行数据分析、模型求解与可视化。",
+      "The course covers model formulation, assumptions, solution methods and validation. Topics include evaluation, regression, time series, mathematical programming and optimization. Students use Python to analyze data, solve models and visualize results in energy, transport and management.",
+      "校园共享单车如何调度？试着确定决策变量、约束条件与目标函数，分析调度成本和缺车率之间的关系。",
+      "How should bikes be redistributed on campus? Define the decisions, constraints and objective, then examine the trade-off between cost and the rate of bike shortages.",
+      ""
     ]
   ],
   "writing": [
@@ -482,12 +462,12 @@
   ],
   "recruiting": [
     [
-      "招生专业、报考条件、名额及申请时间以安徽师范大学和学院当年发布的招生简章为准。",
-      "Please consult the current admissions notices from Anhui Normal University and the school for programs, eligibility, available places and deadlines.",
-      "如想交流时间序列预测、机器学习或能源金融方面的研究问题，可在邮件中简要介绍学习背景、感兴趣的问题，以及已经尝试过的分析方法。",
-      "For questions about time series forecasting, machine learning or energy finance, please briefly describe your academic background, research question and any methods you have tried.",
-      "从用电负荷预测入手，尝试把一个实际问题写成可检验的假设。选定预测时点，列出当时可获得的数据，再用同一组测试样本比较不同方法。",
-      "Start with electricity demand and turn a practical question into a testable hypothesis. Choose a forecast origin, list the data available then and compare models on the same test observations."
+      "目前，我可招收计算机科学与技术、软件工程两个专业的硕士研究生。欢迎对机器学习、智能优化和统计预测感兴趣的同学来信交流。报考条件、招生名额及申请时间以安徽师范大学和学院当年发布的招生简章为准。",
+      "I am currently accepting master’s students in Computer Science and Technology and Software Engineering. I welcome inquiries from students interested in machine learning, intelligent optimization, and statistical forecasting. For eligibility requirements, available places, and application deadlines, please refer to the annual admissions notices from Anhui Normal University and the school.",
+      "我的研究主要利用多源时空数据预测电力负荷、风电与光伏出力、能源价格和旅游需求，并分析影响预测结果的关键因素。我也关注如何修复缺失或异常数据，以及如何利用预测结果优化调度与控制。来信时，欢迎简要介绍你的学习背景、感兴趣的问题和已有的尝试。",
+      "I use spatiotemporal data from multiple sources to forecast electricity demand, wind and solar power generation, energy prices, and tourism demand. I also study what drives these forecasts, how to address missing or anomalous data, and how to use forecasts to improve scheduling and control. In your email, feel free to describe your academic background, the question you want to explore, and any approaches you have tried.",
+      "校园共享单车如何调度，才能让更多同学在早高峰顺利借到车？请根据各停车点的借还记录估计用车需求。在车辆总数和调度预算有限的条件下，建立数学模型，确定从哪里调车、调往哪里、调多少辆。用未参与建模的日期检验方案，比较调度前后的缺车次数和调度成本。",
+      "How should a campus bike-sharing service redistribute bikes so more students can find one during the morning rush? Use rental and return records to estimate demand at each station. Given a fixed fleet and a limited budget, build a model to decide how many bikes to move between stations. Test your plan on days excluded from model development and compare bike shortages and relocation costs with and without the proposed plan."
     ]
   ]
 }

@@ -1,0 +1,5 @@
+exclude:
+  - admin.html
+  - admin
+  - cv
+  - resume
